@@ -1,9 +1,0 @@
-[
-  {
-    "id": "admin-1",
-    "username": "admin",
-    "password": "$2a$10$QDpIfGkmMDVMLwpmTkebgecq4zHW9D0DEuX8ZpIM3j4imRZBnhq6q",
-    "role": "admin",
-    "isApproved": true
-  }
-]
